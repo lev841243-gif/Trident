@@ -1,0 +1,4 @@
+*.blend binary
+*.png binary
+*.cmd text eol=crlf
+*.py text eol=lf

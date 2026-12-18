@@ -1,0 +1,11 @@
+/blender-*-windows-*/
+/temp/
+/frames/
+*.blend[0-9]*
+*.blend@
+__pycache__/
+*.pyc
+.env
+.env.*
+Thumbs.db
+Desktop.ini
